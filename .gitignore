@@ -1,0 +1,36 @@
+# Model weights / large artifacts — never commit these
+final_model/
+models/
+depi_chatbot_simple_artifacts/
+
+# Datasets — large, regenerable, or downloadable (see Data/README.md)
+Data/finetune_dataset.jsonl
+Data/conversational_train.jsonl
+Data/conversational_val.jsonl
+
+# Feedback logs (runtime-generated data)
+feedback/chat_logs.csv
+feedback/pipeline_runs.log
+
+# Gradio runtime cache (local SSL cert, etc.)
+.gradio/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+
+# Environment / secrets
+.env
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db

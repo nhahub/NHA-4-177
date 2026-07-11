@@ -1,0 +1,41 @@
+# Core ML / training
+# NOTE: transformers>=5.0 requires torch>=2.4 — pinned together to avoid
+# transformers silently disabling its PyTorch backend (verified conflict).
+torch>=2.4
+transformers>=5.0
+datasets
+accelerate
+
+# Chatbot UI
+gradio
+
+# Continuous learning / scheduling
+apscheduler
+
+# REST API deployment
+fastapi
+uvicorn
+pydantic
+
+# Experiment tracking
+mlflow
+
+# Data science / utilities
+scikit-learn
+pandas
+numpy
+matplotlib
+
+# Evaluation metrics (BLEU, ROUGE, Perplexity)
+evaluate
+rouge_score
+nltk
+
+# NOTE: if this environment also has spacy/streamlit installed globally,
+# installing the packages above will upgrade `typer` and `protobuf` past
+# versions those tools accept (gradio needs typer>=0.12, mlflow's otel
+# dependency needs protobuf>=5.0, while spacy/streamlit cap both lower).
+# This is an inherent conflict between this project and those unrelated
+# tools sharing the same interpreter — use a virtual environment
+# (python -m venv .venv) to isolate this project instead of pinning
+# around it, which would just break one side or the other.

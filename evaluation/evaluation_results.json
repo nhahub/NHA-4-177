@@ -1,0 +1,51 @@
+{
+  "model_source": "D:\\depi-chatbot\\final_model",
+  "num_samples": 5,
+  "perplexity": 189.0031690730269,
+  "bleu": {
+    "bleu": 0.0,
+    "precisions": [
+      0.060109289617486336,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "brevity_penalty": 1.0,
+    "length_ratio": 2.9516129032258065,
+    "translation_length": 183,
+    "reference_length": 62
+  },
+  "rouge": {
+    "rouge1": 0.11448943213649096,
+    "rouge2": 0.009523809523809525,
+    "rougeL": 0.1,
+    "rougeLsum": 0.1
+  },
+  "sample_predictions": [
+    {
+      "question": "I am sometime to afraid to speak in public_comma_ for example_comma_ during meeting at work.",
+      "reference": "im sorry to hear that_comma_ i was born with a lot of anxiety so i can somewhat relate",
+      "prediction": "It's completely normal to feel a bit nervous when speaking in front of others, especially if you're used to being more comfortable in smaller settings or social situations. Here are some tips that might help:"
+    },
+    {
+      "question": "Doing fine, doing fine. What time is it there?",
+      "reference": "Super early, I'm out in Hawaii.",
+      "prediction": "I'm sorry, but I don't have real-time information about the current time in any specific location. If you're asking for the current time in your own place, please let me know where you"
+    },
+    {
+      "question": "I still get sad thinking that game of thrones is ending",
+      "reference": "I know what you mean_comma_ I love it so much. Who's your favorite character?",
+      "prediction": "I'm sorry to hear about the sadness you're feeling! The show \"Game of Thrones\" has been a beloved series for many years, and it's understandable to feel nostalgic or melancholic at times"
+    },
+    {
+      "question": "I was very angry with how the cowboys team is given so much exposure when I was younger",
+      "reference": "I hated them as well",
+      "prediction": "It's understandable to feel frustrated when you're young about being exposed to certain types of media or sports. However, it's important to remember that everyone has their own unique experiences and perspectives.\n\nCowboy"
+    },
+    {
+      "question": "Not a lot, it has been a long day. How about you?",
+      "reference": "I do indeed! What do you do?",
+      "prediction": "I'm sorry to hear that! It sounds like you've had a busy day as well. Have you found anything interesting or enjoyable during your time off? I'd love to hear more about what brought"
+    }
+  ]
+}
